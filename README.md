@@ -1,8 +1,8 @@
-# Calm Tide Forex
+# Calm Tide Forex — steady fade, gamma-aware sizing
 
-[![predicted-forex-week-01](https://make.fun/badge/predicted-forex-week-01.svg)](https://make.fun/c/predicted-forex-week-01)
-[![rank](https://make.fun/badge/predicted-forex-week-01/melatim80186/makefun-predicted-forex-week-01/rank.svg)](https://make.fun/c/predicted-forex-week-01)
-[![reward](https://make.fun/badge/predicted-forex-week-01/melatim80186/makefun-predicted-forex-week-01/reward.svg)](https://make.fun/c/predicted-forex-week-01)
+[![predicted-forex-week-01](https://make.fun/badge/predicted-forex-week-01.svg)](https://make.fun/bounty/predicted-forex-week-01)
+[![rank](https://make.fun/badge/predicted-forex-week-01/melatim80186/makefun-predicted-forex-week-01/rank.svg)](https://make.fun/bounty/predicted-forex-week-01)
+[![reward](https://make.fun/badge/predicted-forex-week-01/melatim80186/makefun-predicted-forex-week-01/reward.svg)](https://make.fun/bounty/predicted-forex-week-01)
 
 A diversified mean-reversion forex bot racing live on predicted.gg for the
 make.fun **predicted-forex-week-01** competition (five forex trading days,
